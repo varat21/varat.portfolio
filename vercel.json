@@ -1,8 +1,6 @@
 {
   "$schema": "https://openapi.vercel.sh/vercel.json",
-  "rootDirectory": "artifacts/portfolio",
   "framework": "nextjs",
   "installCommand": "cd ../.. && pnpm install --no-frozen-lockfile",
-  "buildCommand": "cd ../.. && pnpm -w run build:vercel",
-  "devCommand": "pnpm run dev"
+  "buildCommand": "cd ../.. && pnpm run build:vercel"
 }

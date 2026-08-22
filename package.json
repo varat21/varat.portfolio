@@ -19,7 +19,7 @@
   "devDependencies": {
     "@jridgewell/remapping": "^2.3.5",
     "@jridgewell/trace-mapping": "^0.3.31",
-    "esbuild": "0.25.12",
+    "esbuild": "^0.21.5",
     "prettier": "^3.9.5",
     "typescript": "~5.9.3"
   }
